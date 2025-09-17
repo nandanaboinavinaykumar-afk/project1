@@ -1,1 +1,1 @@
-example.txt
+print("welcome to python")
